@@ -1,0 +1,48 @@
+ :root {
+    --color-de-fundo-principal: #0d0149;
+    --cor-de-texto: #ffffff;
+    --botao-cor: #eadcd8;
+    --botao-cor-secundaria: #ff3a54;
+    --font-family: "Be Vietnam Pro", sans-serif;
+    --cor-objeto:#4b0080;
+
+
+}
+
+html, body {
+    background-color: var(--color-de-fundo-principal);
+    min-height: 100vh;
+}
+
+.cordefonte{
+    color: var(--cor-de-texto);
+}
+.imagem-de-perfil{
+    width: 60px;
+
+
+}
+
+.cabecario{
+    display: flex;
+    justify-content: center;
+    gap: 10% 20%;
+    font-size: 25px;
+    font-weight: 600;
+    font-family: var(--font-family);
+
+    background-color: var(--cor-objeto); 
+    padding: 20px;
+
+    position: fixed;   
+    top: 0;            
+    left: 0;           
+    width: 100%;       
+}
+
+a {
+    text-decoration: none;
+    color: var(--cor-de-texto);
+    font-family: var(--font-family);
+    font-weight: 600;
+}
